@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.weapon-systems",
-  "displayName": "Deucarian Weapon Systems",
+  "displayName": "KernKit Weapon Systems",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
