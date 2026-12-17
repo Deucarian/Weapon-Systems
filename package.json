@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.weapon-systems",
   "version": "0.2.0",
-  "displayName": "Deucarian Weapon Systems",
+  "displayName": "KernKit Weapon Systems",
   "description": "Reusable weapon orchestration plus Unity authoring assets/providers for active weapon slots, fire cadence, direct/projectile modes, and deterministic weapon intents.",
   "unity": "6000.3",
   "author": {
